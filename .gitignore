@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.env.*
+.envrc
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Migrations (optional depending on your workflow)
+alembic/versions/__pycache__/
+
+# Local DB files (if using sqlite locally)
+*.db
+*.sqlite3
+
+# FastAPI / Uvicorn
+*.pid
+
+# Docker (optional)
+docker-compose.override.yml
+
+# Node (if fullstack in same repo)
+node_modules/
+
+# Secrets
+*.pem
+*.key
+
+# Environment files (VERY IMPORTANT)
+.env
